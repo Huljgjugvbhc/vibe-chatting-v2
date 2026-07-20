@@ -1,0 +1,6 @@
+node_modules
+dist
+.git
+.claude
+attached_assets
+*.log
